@@ -1,0 +1,30 @@
+
+{
+  "name": "coupure-game",
+  "version": "1.0.0",
+  "description": "2D Endless Runner Game: Coupure",
+  "main": "electron-main.js",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:start": "electron .",
+    "electron:dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "vite": "^5.0.0"
+  },
+  "build": {
+    "appId": "com.coupure.game",
+    "productName": "Coupure",
+    "directories": {
+      "output": "dist-exe"
+    },
+    "win": {
+      "target": "portable",
+      "icon": "public/icon.ico"
+    }
+  }
+}
